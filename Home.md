@@ -1,0 +1,2 @@
+Welcome to the Mineward wiki!
+This will contain most of the information that Mineward developers may need to develop using the server's plugins or APIs. All of the plugins and libraries for the server will be forked onto this github project.
